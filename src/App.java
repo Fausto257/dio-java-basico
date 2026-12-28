@@ -5,7 +5,7 @@ public class App {
         var y = x + 90;
         System.out.println("OIiiii  x: "+x);
         System.out.println("OIiiii  y: "+y);
-        y = y * 5;
+        y = y * 6;
         System.out.println("OIiiii: y "+ y);
         System.out.println("Configurando a JDK na versão " + args[0]);
         System.out.println("Programando em " + args[1]);
