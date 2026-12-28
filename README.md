@@ -1,2 +1,2 @@
-# dio-java-b-sico
+# dio-java-basico
 Repositório Java Bradesco DIO
